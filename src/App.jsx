@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import AboutPage from './pages/AboutPage.jsx';
 import CreateEventPage from './pages/CreateEventPage.jsx';
@@ -30,3 +30,7 @@ export default function App() {
     </>
   );
 }
+
+<BrowserRouter basename="/Tech-Events-App">
+{/* your routes */}
+</BrowserRouter>
